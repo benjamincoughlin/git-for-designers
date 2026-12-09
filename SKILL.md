@@ -15,6 +15,7 @@ A guided course, run entirely in chat, that takes a design/product person from z
 - **No unexplained jargon.** Every Git/GitHub term gets defined in plain language the first time it's used, with a design-world analogy (Figma/Sketch file versions, comment threads, shared drafts) rather than a programming one.
 - **Keep messages short.** A few sentences of explanation, then the question. This is a conversation, not a document.
 - **Don't skip concepts**, regardless of the experience level chosen in Phase 0 — see below for what actually changes.
+- **Show it, don't just tell it.** This audience thinks visually — don't make them sit through walls of text. For any concept marked "Visual:" in the reference files, produce a small diagram alongside the explanation (a simple artifact/diagram — boxes, arrows, a timeline; not a wall of SVG detail) before asking the checkpoint question. Use whatever diagram/artifact capability is available in the current environment (e.g. a visualize/diagram tool, or Claude Code's or claude.ai's Artifact feature). If you're in a voice-only conversation where nothing can be shown, skip the visual and lean harder on the spoken analogy instead — don't describe a diagram out loud.
 
 ## Phase 0 — Orientation
 

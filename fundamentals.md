@@ -22,6 +22,8 @@ Teach these eight concepts in order. For each: give the explanation (adapt the w
 
 **Listen for:** the history/timeline of past states — a normal folder only ever shows you the current version of each file.
 
+**Visual:** a simple horizontal timeline of 4-5 dots (commits), each with a tiny label like "added hero," "fixed typo," "new nav" — contrasted with a single box labeled "a normal folder" that only shows "now."
+
 ---
 
 ## 3. Working directory, staging, and commits (the local three steps)
@@ -31,6 +33,8 @@ Teach these eight concepts in order. For each: give the explanation (adapt the w
 **Checkpoint question:** "Why might you want that separate 'staging' step, instead of Git just saving every changed file automatically the moment you save?"
 
 **Listen for:** it lets you choose exactly what goes into a given snapshot — so you can group related changes together and leave unrelated half-finished edits out, rather than saving everything indiscriminately.
+
+**Visual:** three boxes left to right — "Working directory" → "Staging" → "Commit" — with an arrow between each, and a couple of file icons moving across to show only some files get picked up into staging.
 
 ---
 
@@ -52,6 +56,8 @@ Teach these eight concepts in order. For each: give the explanation (adapt the w
 
 **Listen for:** it isolates in-progress or experimental work so the main version stays stable/working the whole time — nobody else is affected until the change is ready and deliberately brought in.
 
+**Visual:** a straight line labeled `main`, with a second line branching off it labeled with an experiment name (e.g. `try-new-nav`), running parallel for a bit before the explanation of merging reconnects it in concept 6.
+
 ---
 
 ## 6. Merging
@@ -61,6 +67,8 @@ Teach these eight concepts in order. For each: give the explanation (adapt the w
 **Checkpoint question:** "After someone finishes their work on a branch and it gets merged into `main`, does the original branch's work disappear, or does main now include it?"
 
 **Listen for:** main now includes it — merging combines the changes in, it doesn't erase or replace anything.
+
+**Visual:** extend concept 5's branch diagram — show the branch line curving back into `main` at a merge point, with `main` continuing on afterward now "containing" both paths.
 
 ---
 
@@ -72,6 +80,8 @@ Teach these eight concepts in order. For each: give the explanation (adapt the w
 
 **Listen for:** Git flags the conflicting section and stops rather than guessing; a person has to look at both versions, decide/combine the final wording, and commit that resolution.
 
+**Visual:** two small text boxes side by side, each showing a different edited version of the same sentence, both pointing into a single "⚠ conflict" box, which then points to one final resolved box.
+
 ---
 
 ## 8. Remotes, push, and pull
@@ -81,6 +91,8 @@ Teach these eight concepts in order. For each: give the explanation (adapt the w
 **Checkpoint question:** "In one sentence, what's the difference between pushing and pulling?"
 
 **Listen for:** pushing sends your local commits up to the shared/remote copy; pulling brings other people's commits down to your local copy. (Direction is the key thing to get right.)
+
+**Visual:** two boxes, "Your computer" and "GitHub (remote)," with an upward arrow labeled "push" and a downward arrow labeled "pull" between them.
 
 ---
 

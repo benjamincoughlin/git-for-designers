@@ -12,6 +12,8 @@ Teach these concepts in order, same loop as Phase 1: explain, ask, wait, respond
 
 **Listen for:** a shared/online home for the repo, plus collaboration features — reviewing, commenting, tracking, notifying — not version control itself.
 
+**Visual:** two stacked layers — a bottom layer labeled "Git (version control, works offline)" and a top layer labeled "GitHub (hosting + collaboration: comments, reviews, issues)."
+
 ---
 
 ## 2. Repositories on GitHub
@@ -42,6 +44,8 @@ Teach these concepts in order, same loop as Phase 1: explain, ask, wait, respond
 
 **Listen for:** create a branch first, so `main` stays stable/shippable while the icon changes are in progress and reviewed.
 
+**Visual:** `main` as a straight line with a GitHub-shaped box above it, a branch peeling off labeled with the change, and a "Create branch" button/dropdown icon at the fork point.
+
 ---
 
 ## 5. Pull requests (PRs)
@@ -52,6 +56,8 @@ Teach these concepts in order, same loop as Phase 1: explain, ask, wait, respond
 
 **Listen for:** it creates a review step — a chance for someone else to look at the exact change, comment, and approve before it becomes part of the shared/main version.
 
+**Visual:** a 4-step horizontal flow — "Branch" → "Pull request opened" → "Review & comments" → "Merged into main" — this is the single most useful diagram in the whole course, since nearly everything else routes through it.
+
 ---
 
 ## 6. Code review flow
@@ -61,6 +67,8 @@ Teach these concepts in order, same loop as Phase 1: explain, ask, wait, respond
 **Checkpoint question:** "A reviewer leaves a comment on your PR that says 'this breaks on mobile' but doesn't explicitly say 'request changes.' Should you treat that as blocking or non-blocking, and what would you do?"
 
 **Listen for:** a plain comment is technically non-blocking, but a substantive issue like a mobile break should be treated as something to address before merging regardless of the formal label — the right move is to ask/clarify or just fix it, not merge past it.
+
+**Visual:** three labeled states side by side with their typical icon/color — "Comment" (speech bubble, neutral), "Approve" (check, green), "Request changes" (x or flag, red) — to make the three outcomes visually distinct.
 
 ---
 
@@ -81,6 +89,8 @@ Teach these concepts in order, same loop as Phase 1: explain, ask, wait, respond
 **Checkpoint question:** "You want to fix a typo in an open-source design tool's docs, but you're not a contributor on that project. Branch or fork?"
 
 **Listen for:** fork — no write access to the original repo, so you copy it, change it there, and PR back.
+
+**Visual:** side-by-side comparison — "Branch: inside a repo you can write to" (one box, a line splitting off inside it) vs. "Fork: a full copy of someone else's repo" (two separate boxes with an arrow between them, then a PR arrow going back).
 
 ---
 
